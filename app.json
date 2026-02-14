@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "InstaClass",
+    "slug": "instaclass-mobile-app",
+    "scheme": "instaclass",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1220"
+      },
+      "package": "com.anonymous.instaclassmobileapp"
+    },
+    "extra": {
+      "apiBaseUrl": "http://localhost:5000"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-notifications"
+    ]
+  }
+}
